@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///K:/cloudOptimo/pages/index.js"],"sourcesContent":["import React from 'react'\n\nconst index = () => {\n\n  // 1) sick leave management system for employees  \n  //  paid leave rules -  if employee join in 1st jan then this employee will be paid leave is 18 right but other date then paid leave will be start in next month  and if employee join 1st feb then this employee paid leave will be 16.5 only  becuase the one month pais leave is 1.5 and but if employeee join 15th feb then this employee paid leave will be 15 becuase  paid leave will be start from next month\n  //  sick leave - all year is only 7 sick leave    \n  // add the sandwithc functionality  \n  // backout Dates (Pl is not allowed ) if paid leave is not availabl then sick leave will be deducted \n  // los of pay - if paid leave and sick leave is not available then lop will be applied \n\n\n  return (\n    <Layout>\n      <LeaveDashboard />\n    </Layout>\n  )\n}\n\nexport default index"],"names":[],"mappings":";;;;;AAAA;;;AAEA,MAAM,QAAQ;IAEZ,kDAAkD;IAClD,qZAAqZ;IACrZ,kDAAkD;IAClD,oCAAoC;IACpC,qGAAqG;IACrG,uFAAuF;IAGvF,qBACE,qKAAC;kBACC,cAAA,qKAAC;;;;;;;;;;AAGP;uCAEe","debugId":null}}]
+}
