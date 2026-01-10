@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { calculatePLEntitlement, SICK_LEAVE_ENTITLEMENT, calculateLeaveDays, processLeaveDeduction } from '../utils/leaveUtils';
 import ApplyLeaveModal from './ApplyLeaveModal';
+// Added React Icons
+import { FaCheck, FaTimes } from 'react-icons/fa';
 
 const LeaveDashboard = () => {
     const [employee, setEmployee] = useState({
@@ -162,13 +164,17 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true }) => (
                                         onClick={() => onApprove && onApprove(item.id)}
                                         className={`border border-green-200 bg-transparent p-1 ${item.status !== 'Pending' ? 'cursor-not-allowed opacity-50' : 'cursor-pointer'}`}
                                         disabled={item.status !== 'Pending'}
-                                    >✅</button>
+                                    >
+                                        <FaCheck className="text-green-600" />
+                                    </button>
                                 )}
                                 <button
                                     onClick={() => onReject && onReject(item.id)}
                                     className={`border border-red-200 bg-transparent p-1 ${item.status === 'Rejected' ? 'cursor-not-allowed opacity-50' : 'cursor-pointer'}`}
                                     disabled={item.status === 'Rejected'}
-                                >❌</button>
+                                >
+                                    <FaTimes className="text-red-600" />
+                                </button>
                             </div>
                         </td>
                     </tr>

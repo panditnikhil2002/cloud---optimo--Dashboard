@@ -1063,8 +1063,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react/index.js [client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$utils$2f$leaveUtils$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/utils/leaveUtils.js [client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ApplyLeaveModal$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ApplyLeaveModal.js [client] (ecmascript)");
+// Added React Icons
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-icons/fa/index.mjs [client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
+;
 ;
 ;
 ;
@@ -1184,7 +1187,7 @@ const LeaveDashboard = ()=>{
                         children: "Leave Availability"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 83,
+                        lineNumber: 85,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1193,13 +1196,13 @@ const LeaveDashboard = ()=>{
                         children: "Apply Leave"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 84,
+                        lineNumber: 86,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 82,
+                lineNumber: 84,
                 columnNumber: 13
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1211,7 +1214,7 @@ const LeaveDashboard = ()=>{
                         color: "#0ea5e9"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 88,
+                        lineNumber: 90,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(BalanceCard, {
@@ -1220,13 +1223,13 @@ const LeaveDashboard = ()=>{
                         color: "#f43f5e"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 89,
+                        lineNumber: 91,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 87,
+                lineNumber: 89,
                 columnNumber: 13
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1237,7 +1240,7 @@ const LeaveDashboard = ()=>{
                         children: "Upcoming Leaves"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 93,
+                        lineNumber: 95,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1248,18 +1251,18 @@ const LeaveDashboard = ()=>{
                             onReject: handleReject
                         }, void 0, false, {
                             fileName: "[project]/components/LeaveDashboard.js",
-                            lineNumber: 95,
+                            lineNumber: 97,
                             columnNumber: 21
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 94,
+                        lineNumber: 96,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 92,
+                lineNumber: 94,
                 columnNumber: 13
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1269,7 +1272,7 @@ const LeaveDashboard = ()=>{
                         children: "Leave History"
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 100,
+                        lineNumber: 102,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1281,18 +1284,18 @@ const LeaveDashboard = ()=>{
                             enableOption: false
                         }, void 0, false, {
                             fileName: "[project]/components/LeaveDashboard.js",
-                            lineNumber: 102,
+                            lineNumber: 104,
                             columnNumber: 21
                         }, ("TURBOPACK compile-time value", void 0))
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 101,
+                        lineNumber: 103,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 99,
+                lineNumber: 101,
                 columnNumber: 13
             }, ("TURBOPACK compile-time value", void 0)),
             isModalOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ApplyLeaveModal$2e$js__$5b$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1302,13 +1305,13 @@ const LeaveDashboard = ()=>{
                 existingRequests: leaveHistory.filter((l)=>l.status === 'Pending')
             }, void 0, false, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 107,
+                lineNumber: 109,
                 columnNumber: 17
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/components/LeaveDashboard.js",
-        lineNumber: 81,
+        lineNumber: 83,
         columnNumber: 9
     }, ("TURBOPACK compile-time value", void 0));
 };
@@ -1330,7 +1333,7 @@ const BalanceCard = ({ title, value, color, sublabel = "This month" })=>/*#__PUR
                                 children: value
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 122,
+                                lineNumber: 124,
                                 columnNumber: 17
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1338,13 +1341,13 @@ const BalanceCard = ({ title, value, color, sublabel = "This month" })=>/*#__PUR
                                 children: "remaining"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 123,
+                                lineNumber: 125,
                                 columnNumber: 17
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 121,
+                        lineNumber: 123,
                         columnNumber: 13
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
@@ -1352,13 +1355,13 @@ const BalanceCard = ({ title, value, color, sublabel = "This month" })=>/*#__PUR
                         children: title
                     }, void 0, false, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 125,
+                        lineNumber: 127,
                         columnNumber: 13
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 120,
+                lineNumber: 122,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1366,13 +1369,13 @@ const BalanceCard = ({ title, value, color, sublabel = "This month" })=>/*#__PUR
                 children: sublabel
             }, void 0, false, {
                 fileName: "[project]/components/LeaveDashboard.js",
-                lineNumber: 127,
+                lineNumber: 129,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/components/LeaveDashboard.js",
-        lineNumber: 119,
+        lineNumber: 121,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 _c1 = BalanceCard;
@@ -1388,60 +1391,60 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true })=>/*#__PU
                                 children: "Employee"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 136,
+                                lineNumber: 138,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "Leave Type"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 137,
+                                lineNumber: 139,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "Start Date"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 138,
+                                lineNumber: 140,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "End Date"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 139,
+                                lineNumber: 141,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "No. of Days"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 140,
+                                lineNumber: 142,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "Status"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 141,
+                                lineNumber: 143,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0)),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                 children: "Action"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 142,
+                                lineNumber: 144,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/LeaveDashboard.js",
-                        lineNumber: 135,
+                        lineNumber: 137,
                         columnNumber: 17
                     }, ("TURBOPACK compile-time value", void 0))
                 }, void 0, false, {
                     fileName: "[project]/components/LeaveDashboard.js",
-                    lineNumber: 134,
+                    lineNumber: 136,
                     columnNumber: 13
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -1452,35 +1455,35 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true })=>/*#__PU
                                         children: item.employee
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 148,
+                                        lineNumber: 150,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                         children: item.type
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 149,
+                                        lineNumber: 151,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                         children: item.start
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 150,
+                                        lineNumber: 152,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                         children: item.end
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 151,
+                                        lineNumber: 153,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                         children: item.days
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 152,
+                                        lineNumber: 154,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1489,12 +1492,12 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true })=>/*#__PU
                                             children: item.status
                                         }, void 0, false, {
                                             fileName: "[project]/components/LeaveDashboard.js",
-                                            lineNumber: 154,
+                                            lineNumber: 156,
                                             columnNumber: 29
                                         }, ("TURBOPACK compile-time value", void 0))
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 153,
+                                        lineNumber: 155,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1505,37 +1508,49 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true })=>/*#__PU
                                                     onClick: ()=>onApprove && onApprove(item.id),
                                                     className: `border border-green-200 bg-transparent p-1 ${item.status !== 'Pending' ? 'cursor-not-allowed opacity-50' : 'cursor-pointer'}`,
                                                     disabled: item.status !== 'Pending',
-                                                    children: "✅"
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$client$5d$__$28$ecmascript$29$__["FaCheck"], {
+                                                        className: "text-green-600"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/LeaveDashboard.js",
+                                                        lineNumber: 168,
+                                                        columnNumber: 41
+                                                    }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/LeaveDashboard.js",
-                                                    lineNumber: 161,
+                                                    lineNumber: 163,
                                                     columnNumber: 37
                                                 }, ("TURBOPACK compile-time value", void 0)),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                     onClick: ()=>onReject && onReject(item.id),
                                                     className: `border border-red-200 bg-transparent p-1 ${item.status === 'Rejected' ? 'cursor-not-allowed opacity-50' : 'cursor-pointer'}`,
                                                     disabled: item.status === 'Rejected',
-                                                    children: "❌"
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$client$5d$__$28$ecmascript$29$__["FaTimes"], {
+                                                        className: "text-red-600"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/LeaveDashboard.js",
+                                                        lineNumber: 176,
+                                                        columnNumber: 37
+                                                    }, ("TURBOPACK compile-time value", void 0))
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/LeaveDashboard.js",
-                                                    lineNumber: 167,
+                                                    lineNumber: 171,
                                                     columnNumber: 33
                                                 }, ("TURBOPACK compile-time value", void 0))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/LeaveDashboard.js",
-                                            lineNumber: 159,
+                                            lineNumber: 161,
                                             columnNumber: 29
                                         }, ("TURBOPACK compile-time value", void 0))
                                     }, void 0, false, {
                                         fileName: "[project]/components/LeaveDashboard.js",
-                                        lineNumber: 158,
+                                        lineNumber: 160,
                                         columnNumber: 25
                                     }, ("TURBOPACK compile-time value", void 0))
                                 ]
                             }, item.id, true, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 147,
+                                lineNumber: 149,
                                 columnNumber: 21
                             }, ("TURBOPACK compile-time value", void 0))),
                         data.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
@@ -1545,29 +1560,29 @@ const LeaveTable = ({ data, onApprove, onReject, enableOption = true })=>/*#__PU
                                 children: "No records found"
                             }, void 0, false, {
                                 fileName: "[project]/components/LeaveDashboard.js",
-                                lineNumber: 178,
+                                lineNumber: 184,
                                 columnNumber: 25
                             }, ("TURBOPACK compile-time value", void 0))
                         }, void 0, false, {
                             fileName: "[project]/components/LeaveDashboard.js",
-                            lineNumber: 177,
+                            lineNumber: 183,
                             columnNumber: 21
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/LeaveDashboard.js",
-                    lineNumber: 145,
+                    lineNumber: 147,
                     columnNumber: 13
                 }, ("TURBOPACK compile-time value", void 0))
             ]
         }, void 0, true, {
             fileName: "[project]/components/LeaveDashboard.js",
-            lineNumber: 133,
+            lineNumber: 135,
             columnNumber: 9
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/components/LeaveDashboard.js",
-        lineNumber: 132,
+        lineNumber: 134,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 _c2 = LeaveTable;

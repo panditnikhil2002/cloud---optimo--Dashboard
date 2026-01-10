@@ -16,6 +16,7 @@
     --color-red-200: #ffcaca;
     --color-red-600: #e40014;
     --color-green-200: #b9f8cf;
+    --color-green-600: #00a544;
     --color-gray-50: #f9fafb;
     --color-gray-300: #d1d5dc;
     --color-gray-400: #99a1af;
@@ -44,6 +45,7 @@
       --color-red-200: lab(86.017% 19.8815 7.75869);
       --color-red-600: lab(48.4493% 77.4328 61.5452);
       --color-green-200: lab(92.4222% -26.4702 12.9427);
+      --color-green-600: lab(59.0978% -58.6621 41.2579);
       --color-gray-50: lab(98.2596% -.247031 -.706708);
       --color-gray-300: lab(85.1236% -.612259 -3.7138);
       --color-gray-400: lab(65.9269% -.832707 -8.17474);
@@ -542,6 +544,10 @@
 
   .text-gray-500 {
     color: var(--color-gray-500);
+  }
+
+  .text-green-600 {
+    color: var(--color-green-600);
   }
 
   .text-red-600 {
