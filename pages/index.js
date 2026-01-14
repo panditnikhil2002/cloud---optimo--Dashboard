@@ -1,8 +1,8 @@
 import React from 'react'
-import Layout from '../components/Layout'
-import LeaveDashboard from '../components/LeaveDashboard'
+import Layout from '../components/layout/Layout'
+import LeaveDashboard from '../components/dashboard/LeaveDashboard'
 
-const index = () => { 
+const index = () => {
   return (
     <Layout>
       <LeaveDashboard />
